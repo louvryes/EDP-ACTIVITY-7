@@ -26,7 +26,7 @@ namespace PayrollManagementSystem
         private void CustomizeForm()
         {
             // Form settings
-            this.Text = "Payment Management System - Login";
+            this.Text = "Arcane Enterprises - Payroll System Login";
             this.Size = new System.Drawing.Size(650, 620);
             this.FormBorderStyle = FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;

@@ -46,7 +46,7 @@ namespace PayrollManagementSystem
             // Beta Version
             Label lblVersion = new Label()
             {
-                Text = "beta version 1.1",
+                Text = "beta version 1.2",
                 Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Italic),
                 ForeColor = System.Drawing.Color.FromArgb(52, 152, 219),
                 Location = new System.Drawing.Point(40, 52),
