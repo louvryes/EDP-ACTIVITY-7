@@ -62,6 +62,16 @@ namespace PayrollManagementSystem
             this.Controls.Add(mainContent);
             this.Controls.Add(headerPanel);
             StartClockTimer();
+Label lblFooter = new Label()
+            {
+                Text = "© 2025 Arcane Enterprises Payroll System | All Rights Reserved",
+                Font = new Font("Segoe UI", 8F, FontStyle.Italic),
+                ForeColor = Color.Gray,
+                Dock = DockStyle.Bottom,
+                Height = 25,
+                TextAlign = ContentAlignment.MiddleCenter
+            };
+            this.Controls.Add(lblFooter);
         }
 
         private Panel CreateHeaderPanel()
